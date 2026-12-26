@@ -82,4 +82,4 @@ This is an early command-line project. The game logic currently lives in one fil
 
 ## License
 
-No license has been added yet. Until a license is chosen, the repository is publicly viewable, but reuse and redistribution are not automatically granted.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
